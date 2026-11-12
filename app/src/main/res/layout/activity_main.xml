@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent" android:fillViewport="true">
+<LinearLayout android:id="@+id/main" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="16dp">
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="ConexionBD" android:textSize="24sp" android:layout_marginBottom="16dp" />
+    <EditText android:id="@+id/txtid" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="ID" android:inputType="number" android:minHeight="48dp" />
+    <EditText android:id="@+id/txtnombre" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Nombre" android:inputType="textPersonName" android:minHeight="48dp" />
+    <EditText android:id="@+id/txtapellido" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Apellido" android:inputType="textPersonName" android:minHeight="48dp" />
+    <Button android:id="@+id/btnguardar" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Guardar" />
+    <Button android:id="@+id/btnconsultar" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Consultar" />
+    <Button android:id="@+id/btnmodificar" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Modificar" />
+    <Button android:id="@+id/btneliminar" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Eliminar" />
+    <Button android:id="@+id/btnlistado" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Listado" />
+    <Button android:id="@+id/btnlimpiar" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Limpiar" />
+</LinearLayout>
+</ScrollView>
